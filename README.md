@@ -8,8 +8,6 @@
 
 ## 🚀 About Me
 
-* 🔭 Currently working on **[Dev Tinder](https://github.com/nitinpurohit412/devTinder)**
-* 🌱 Currently learning **Node.js & Backend Development**
 * 💻 Interested in **Frontend & Full-Stack Web Development**
 * 🧠 Improving my **JavaScript & DSA skills**
 * ⚡ I enjoy building projects and learning by doing
