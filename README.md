@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-* 💻 Interested in **Frontend & Full-Stack Web Development**
+* 💻 Interested in **Full-Stack Web Development**
 * 🧠 Improving my **JavaScript & DSA skills**
 * ⚡ I enjoy building projects and learning by doing
 * 📍 India
