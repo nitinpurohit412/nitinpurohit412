@@ -1,129 +1,170 @@
-<h1 align="center">Hi, I'm Nitin Purohit 👋</h1>
-<h3 align="center">Full-Stack Developer · JavaScript Enthusiast</h3>
+ <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,100:1D4ED8&height=210&section=header&text=NITIN%20PUROHIT&fontSize=48&fontColor=E2E8F0&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%7C%20JAVASCRIPT%20ECOSYSTEM&descAlignY=63&descSize=14" width="100%" alt="Nitin Purohit"/>
+  
+  <br/>
 
-<p align="center">
-  I build web applications, explore new technologies, and enjoy turning ideas into functional products.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=520&lines=Building+useful+things+for+the+web;Learning+by+building;Curious+about+how+systems+work" alt="Typing animation"/>
+
+  <br/><br/>
+
+  <a href="https://nitinportfolio-a5283.web.app/">PORTFOLIO ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nitinpurohit412">GITHUB ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">LINKEDIN ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://x.com/nitinpurohit_2">X ↗</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:nitinpurohit412@gmail.com">EMAIL ↗</a>
+</div>
+
+<br/>
+
+## 01 / ABOUT ME
+
+```js
+const nitin = {
+  role: "Full-Stack Developer",
+  focus: "Building digital products",
+  interests: [
+    "Web Development",
+    "System Design",
+    "Artificial Intelligence"
+  ],
+  mindset: "Learn → Build → Improve"
+};
+```
+
+I'm **Nitin Purohit**, a developer who enjoys turning ideas into functional products.
+
+I primarily work with the JavaScript ecosystem, building applications across the frontend and backend. I enjoy solving problems, exploring how things work, and constantly pushing myself to learn something new.
+
+<br/>
+
+## 02 / CURRENT FOCUS
+
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <h3>⌘ BUILD</h3>
+      Full-stack applications
+    </td>
+    <td width="33%" align="center">
+      <h3>◈ LEARN</h3>
+      DSA & System Design
+    </td>
+    <td width="33%" align="center">
+      <h3>↗ EXPLORE</h3>
+      AI & scalable systems
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 03 / SELECTED PROJECTS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01. DevTinder</h3>
+      <p>A developer networking platform that helps developers discover, connect, and communicate with other developers.</p>
+      <p>
+        <code>React</code>
+        <code>Redux</code>
+        <code>Node.js</code>
+        <code>MongoDB</code>
+        <code>Socket.IO</code>
+      </p>
+      <a href="https://github.com/nitinpurohit412/devTinder">VIEW SOURCE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02. ModelVault</h3>
+      <p>A role-based model access management system featuring user roles, permission management, and protected API endpoints.</p>
+      <p>
+        <code>React</code>
+        <code>Node.js</code>
+        <code>Express</code>
+        <code>MongoDB</code>
+        <code>JWT</code>
+      </p>
+      <a href="https://github.com/nitinpurohit412/ModelVault">VIEW SOURCE ↗</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 04 / TECHNOLOGY UNIVERSE
+
+**FRONTEND**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind&theme=dark" alt="Frontend technologies"/>
 </p>
 
-<p align="center">
-  <a href="https://nitinportfolio-a5283.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/nitinpurohit412">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/nitinpurohit_2">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="mailto:nitinpurohit412@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+**BACKEND & DATABASE**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend technologies"/>
 </p>
 
----
+**TOOLS & PLATFORMS**
 
-## 👨‍💻 About Me
-
-I'm a developer focused on **full-stack web development**, primarily working within the JavaScript ecosystem.
-
-I enjoy understanding how things work, solving problems, and building projects that challenge me to learn something new.
-
-> **My approach:** learn deeply, build consistently, and keep improving.
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Status |
-|---|---|---|
-| **[DevTinder](https://github.com/nitinpurohit412/devTinder)** | A networking platform where developers can discover and connect with other developers. | ![Development](https://img.shields.io/badge/Status-Development-yellow?style=flat-square) |
-| **[ModelVault](https://github.com/nitinpurohit412/ModelVault)** | A role-based access management system with user roles, permissions, and protected APIs. | ![In Progress](https://img.shields.io/badge/Status-In%20Progress-blue?style=flat-square) |
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Databases**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS EC2](https://img.shields.io/badge/AWS%20EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🌱 Currently Exploring
-
-- 📚 Data Structures & Algorithms
-- 🏗️ System Design
-- 🐍 Python and Artificial Intelligence
-- ⚙️ Scalable backend architecture
-
----
-
-## ✨ A Few Things About Me
-
-- 🔨 I enjoy learning by building real projects.
-- 🔍 I'm interested in how large-scale software systems work.
-- 🧪 I like experimenting with new ideas and technologies.
-- 📈 I believe consistency matters more than perfection.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nitinpurohit412&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Nitin's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinpurohit412&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,firebase,aws,vscode&theme=dark" alt="Development tools"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nitinpurohit412&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<p>
+  <code>Mongoose</code>
+  <code>REST APIs</code>
+  <code>JWT Authentication</code>
+  <code>Socket.IO</code>
 </p>
+
+<br/>
+
+## 05 / CURRENTLY EXPLORING
+
+| Area | Focus |
+|---|---|
+| Problem Solving | Data Structures & Algorithms |
+| Architecture | Low-Level & High-Level System Design |
+| Programming | Python |
+| AI | Neural Networks & Transformers |
+| Backend | Scalable application architecture |
+
+<br/>
+
+## 06 / GITHUB ACTIVITY
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nitinpurohit412&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinpurohit412&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nitinpurohit412&bg_color=0D1117&color=94A3B8&line=60A5FA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+</div>
+
+<br/>
 
 ---
 
-## 📫 Let's Connect
+<div align="center">
 
-<p align="center">
-  Feel free to explore my repositories, open an issue, or reach out — I'm always up for a good conversation about code.
-</p>
+### LET'S BUILD SOMETHING INTERESTING.
 
-<p align="center">
-  <a href="https://nitinportfolio-a5283.web.app/">Portfolio</a> ·
-  <a href="https://github.com/nitinpurohit412">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">LinkedIn</a> ·
-  <a href="https://x.com/nitinpurohit_2">X</a> ·
-  <a href="mailto:nitinpurohit412@gmail.com">Email</a>
-</p>
+Open to learning, collaboration, and good engineering conversations.
 
----
+<a href="mailto:nitinpurohit412@gmail.com">GET IN TOUCH ↗</a>
 
-<p align="center">
-  <i>Building, breaking, learning, and building again.</i>
-</p>
+<br/><br/>
+
+<sub>Designed with curiosity. Built with code. Always evolving.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0B1220&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
