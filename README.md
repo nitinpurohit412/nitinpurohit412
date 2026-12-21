@@ -8,25 +8,25 @@
 
   <br/>
 
- <p align="center">
-  <a href="https://nitinportfolio-a5283.web.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/>
+<p align="center">
+  <a href="https://nitinportfolio-a5283.web.app/" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio" />
   </a>
   &nbsp;
-  <a href="https://github.com/nitinpurohit412" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GITHUB-View%20Profile-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <a href="https://github.com/nitinpurohit412" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/GITHUB-View%20Profile-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-1E293B?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-1E293B?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://x.com/nitinpurohit_2" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/X-Follow%20Me-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X"/>
+  <a href="https://x.com/nitinpurohit_2" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/X-Follow%20Me-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" />
   </a>
   &nbsp;
-  <a href="mailto:nitinpurohit412@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
+  <a href="mailto:nitinpurohit412@gmail.com" style="text-decoration:none;">
+    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 </div>
