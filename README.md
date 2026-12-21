@@ -1,124 +1,107 @@
-<h1 align="center">Hey 👋, I'm Nitin Purohit</h1>
+<!-- HEADER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=180&section=header&text=Nitin%20Purohit&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Nitin Purohit banner" />
 
-<h3 align="center">
-  Frontend Developer • Full-Stack Developer in Progress • JavaScript Enthusiast
-</h3>
+  <h3>Full-Stack Developer · JavaScript Enthusiast</h3>
 
----
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=480&lines=Building+things+for+the+web;Learning+by+building;Always+curious%2C+always+improving" alt="Typing SVG" />
 
-## 🚀 About Me
+  <br/>
 
-* 💻 Interested in **Full-Stack Web Development**
-* 🧠 Improving my **JavaScript & DSA skills**
-* ⚡ I enjoy building projects and learning by doing
-* 📍 India
-* 📫 Reach me at **[nitinpurohit412@gmail.com](mailto:nitinpurohit412@gmail.com)**
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=javascript,typescript,html,css" />
-</p>
-
-### ⚛️ Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap" />
-</p>
-
-### 🧩 Backend & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
-</p>
-
-### 🛠️ Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm" />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <a href="https://github.com/nitinpurohit412">
-    <img src="https://streak-stats.demolab.com/?user=nitinpurohit412&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://nitinportfolio-a5283.web.app/">
+    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=googlechrome&logoColor=93C5FD" alt="Portfolio"/>
   </a>
+  <a href="https://github.com/nitinpurohit412">
+    <img src="https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/nitinpurohit_2">
+    <img src="https://img.shields.io/badge/X-1E293B?style=flat-square&logo=x&logoColor=FFFFFF" alt="X"/>
+  </a>
+  <a href="mailto:nitinpurohit412@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=F87171" alt="Email"/>
+  </a>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hi! I'm **Nitin Purohit**, a developer passionate about building useful digital products and exploring how technology works.
+
+I'm focused on **Full-Stack Web Development**, primarily working with the JavaScript ecosystem. I enjoy turning ideas into functional applications, solving problems, and continuously improving my code.
+
+- 🔭 Working on full-stack web applications.
+- 🚀 Building projects like **DevTinder** and **ModelVault**.
+- 🧠 Strengthening my Data Structures & Algorithms skills.
+- 🌱 Exploring System Design, Python, and Artificial Intelligence.
+- 👯 Open to collaborating on interesting web development projects.
+
+> I believe in learning by building, experimenting, and improving with every project.
+
+---
+
+## 🧰 Tech Stack
+
+### Frontend
+<p>
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-1E293B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Redux_Toolkit-1E293B?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux Toolkit"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"/>
+</p>
+
+### Backend & Database
+<p>
+  <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
+  <img src="https://img.shields.io/badge/Socket.IO-1E293B?style=flat-square&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO"/>
+  <img src="https://img.shields.io/badge/JWT-1E293B?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT"/>
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Postman-1E293B?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Firebase-1E293B?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/AWS-1E293B?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
+  <img src="https://img.shields.io/badge/VS_Code-1E293B?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
 </p>
 
 ---
 
-## 🌐 Connect With Me
+## 🚀 Featured Projects
 
-<p align="left">
+### DevTinder
+A developer networking platform for discovering and connecting with other developers.
 
-<a href="https://github.com/nitinpurohit412">
-  <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub"/>
-</a>
+**Focus:** Authentication · Developer Connections · Profile Management · Real-time Chat
 
-<a href="https://www.instagram.com/nitin_purohit_2">
-  <img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram"/>
-</a>
+### ModelVault
+A role-based model access management system with Admin, Manager, and User roles.
 
-<a href="https://leetcode.com/nitin_purohit">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/leetcode/leetcode-original.svg" width="45" alt="LeetCode"/>
-</a>
-
-</p>
-
-📧 **Email:** [nitinpurohit412@gmail.com](mailto:nitinpurohit412@gmail.com)
+**Focus:** RBAC · JWT Authentication · Permission Management · Protected APIs
 
 ---
 
-## 🧑‍💻 Currently
+## 🌱 Currently Exploring
 
-<table>
-<tr>
-<td width="50%">
-
-### 🌱 Learning
-
-* JavaScript
-* Node.js
-* Express.js
-* MongoDB
-* Data Structures & Algorithms
-* Full-Stack Development
-
-</td>
-
-<td width="50%">
-
-### 🔨 Building
-
-* 🚀 **Dev Tinder**
-* 🌐 Full-Stack Web Applications
-* ⚛️ React Projects
-* 🔌 REST APIs
-* 🗄️ Backend & Database Projects
-
-</td>
-</tr>
-</table>
-
-### 🎯 My Current Focus
-
-> **Learn → Build → Practice → Improve → Repeat**
-
-I'm currently focused on becoming a stronger **Full-Stack Developer** by building real-world projects, improving my JavaScript fundamentals, learning backend development, and consistently practicing DSA.
+- Data Structures & Algorithms
+- System Design
+- Python and Artificial Intelligence
+- Scalable backend architecture
 
 ---
 
-<p align="center">
-  <i>“Build. Break. Learn. Repeat.”</i>
-</p>
-
-<p align="center">
-  ⭐ Thanks for visiting my profile!
-</p>
+<div align="center">
+  <h3>Thanks for stopping by! 👋</h3>
+  <p>Let's build something meaningful.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer" width="100%" alt="Footer banner"/>
+</div>
