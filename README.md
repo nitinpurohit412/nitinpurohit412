@@ -8,21 +8,27 @@
 
   <br/>
 
-  <a href="https://nitinportfolio-a5283.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-1E293B?style=flat-square&logo=googlechrome&logoColor=93C5FD" alt="Portfolio"/>
+ <p align="center">
+  <a href="https://nitinportfolio-a5283.web.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-1E293B?style=for-the-badge&logo=googlechrome&logoColor=60A5FA" alt="Portfolio"/>
   </a>
-  <a href="https://github.com/nitinpurohit412">
-    <img src="https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+  &nbsp;
+  <a href="https://github.com/nitinpurohit412" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GITHUB-View%20Profile-1E293B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">
-    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-1E293B?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
   </a>
-  <a href="https://x.com/nitinpurohit_2">
-    <img src="https://img.shields.io/badge/X-1E293B?style=flat-square&logo=x&logoColor=FFFFFF" alt="X"/>
+  &nbsp;
+  <a href="https://x.com/nitinpurohit_2" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/X-Follow%20Me-1E293B?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X"/>
   </a>
+  &nbsp;
   <a href="mailto:nitinpurohit412@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1E293B?style=flat-square&logo=gmail&logoColor=F87171" alt="Email"/>
+    <img src="https://img.shields.io/badge/EMAIL-Say%20Hello-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
   </a>
+</p>
 </div>
 
 ---
