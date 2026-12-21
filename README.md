@@ -1,92 +1,157 @@
-<h1 align="center">Nitin Purohit</h1>
-<h3 align="center">Full-Stack Developer · JavaScript Enthusiast</h3>
+ <div align="center">
 
-<p align="center">
-  <a href="https://nitinportfolio-a5283.web.app/"><img src="https://img.shields.io/badge/Portfolio-3A7BD5?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/nitinpurohit412"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/nitinpurohit_2"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
-  <a href="mailto:nitinpurohit412@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D12,100:14243A&height=160&section=header&text=NITIN@DEVSTATION&fontSize=42&fontColor=E5E7EB&fontAlignY=45&desc=FULL-STACK%20DEVELOPER%20%7C%20JAVASCRIPT%20ECOSYSTEM&descSize=13&descAlignY=72" width="100%" alt="Nitin at Devstation"/>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=4ADE80&center=true&vCenter=true&width=550&lines=%24+building+digital+products...;%24+learning+by+building...;%24+debugging+life+one+bug+at+a+time..." alt="Terminal typing animation"/>
 
-## 👋 About Me
+<br/>
 
-I'm a developer focused on **full-stack web development**, primarily working within the JavaScript ecosystem.
+<a href="https://nitinportfolio-a5283.web.app/">PORTFOLIO</a> &nbsp; // &nbsp;
+<a href="https://github.com/nitinpurohit412">GITHUB</a> &nbsp; // &nbsp;
+<a href="https://www.linkedin.com/in/nitin-purohit-3978093ab/">LINKEDIN</a> &nbsp; // &nbsp;
+<a href="https://x.com/nitinpurohit_2">X</a> &nbsp; // &nbsp;
+<a href="mailto:nitinpurohit412@gmail.com">EMAIL</a>
 
-I enjoy understanding how things work, solving problems, and building projects that challenge me to learn something new.
-
-> 💡 **My approach:** learn deeply, build consistently, and keep improving.
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+### `~/about` — Who am I?
 
-<p align="center">
-  <b>Frontend</b><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind&perline=7" />
+```bash
+┌──[nitin@devstation]─[~/about]
+│
+├─$ whoami
+│  Nitin Purohit
+│  Full-Stack Developer
+│
+├─$ cat about.txt
+│  Passionate about building useful digital products.
+│  Interested in how things work behind the scenes.
+│  Always experimenting, learning and improving.
+│
+├─$ cat philosophy.txt
+│  Learn deeply. Build consistently. Stay curious.
+│
+└─$ _
+```
+
+### `~/projects` — Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**01. DevTinder**
+
+`[ DEVELOPER NETWORKING ]`
+
+A platform where developers can discover, connect, and communicate with other developers.
+
+**Built with**
+
+`React` `Redux Toolkit` `Node.js` `MongoDB` `Socket.IO`
+
+<a href="https://github.com/nitinpurohit412/devTinder">[ VIEW_SOURCE ↗ ]</a>
+
+</td>
+<td width="50%" valign="top">
+
+**02. ModelVault**
+
+`[ ACCESS MANAGEMENT ]`
+
+An RBAC-based model access management system with user roles, permission assignment, and protected APIs.
+
+**Built with**
+
+`React` `Node.js` `Express` `MongoDB` `JWT`
+
+<a href="https://github.com/nitinpurohit412/ModelVault">[ VIEW_SOURCE ↗ ]</a>
+
+</td>
+</tr>
+</table>
+
+### `~/stack` — Installed technologies
+
+**// FRONTEND**
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux,tailwind&theme=dark" alt="Frontend stack"/>
 </p>
 
-<p align="center">
-  <b>Backend & Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,socketio&perline=4" />
+**// BACKEND & DATABASE**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend stack"/>
 </p>
 
-<p align="center">
-  <b>Tools & Platforms</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,firebase,aws,vscode&perline=6" />
+**// TOOLS & INFRASTRUCTURE**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,firebase,aws,vscode&theme=dark" alt="Developer tools"/>
 </p>
 
-<p align="center">
-  <sub>Also working with: REST APIs · JWT · Mongoose · AWS EC2</sub>
-</p>
+```text
+[ ADDITIONAL MODULES ]
+Mongoose | REST APIs | JWT | Socket.IO
+```
+
+### `~/currently-learning` — What's running in the background?
+
+```bash
+┌──[nitin@devstation]─[~/learning]
+│
+├─$ cat learning.log
+│  [01] Data Structures & Algorithms
+│  [02] System Design
+│  [03] Python
+│  [04] Neural Networks & Transformers
+│  [05] Scalable Backend Architecture
+│
+└─$ status: ALWAYS_LEARNING
+```
+
+### `~/github` — Repository activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=nitinpurohit412&show_icons=true&hide_border=true&bg_color=0D1117&title_color=4ADE80&icon_color=4ADE80&text_color=C9D1D9" height="165" alt="GitHub stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinpurohit412&layout=compact&hide_border=true&bg_color=0D1117&title_color=4ADE80&text_color=C9D1D9" height="165" alt="Most used languages"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nitinpurohit412&bg_color=0D1117&color=C9D1D9&line=4ADE80&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"/>
+
+</div>
 
 ---
 
-## 🌱 Currently Exploring
+### `~/contact` — Establish connection
 
-<p align="center">
-  📚 Data Structures & Algorithms &nbsp;·&nbsp; 🏗️ System Design &nbsp;·&nbsp; 🐍 Python & AI &nbsp;·&nbsp; ⚙️ Scalable Backend Architecture
-</p>
+```bash
+┌──[nitin@devstation]─[~/contact]
+│
+├─$ echo "Open to collaboration"
+│
+├─$ email
+│  nitinpurohit412@gmail.com
+│
+├─$ website
+│  nitinportfolio-a5283.web.app
+│
+├─$ availability
+│  Open to learning, collaboration and opportunities.
+│
+└─$ exit
+```
 
----
+<div align="center">
 
-## 🚀 Featured Projects
+**`[ CONNECTION TERMINATED ]`**
 
-| Project | Description | Status |
-|:--------|:------------|:------:|
-| **[DevTinder](https://github.com/nitinpurohit412/devTinder)** | A networking platform where developers can discover and connect with other developers. | 🟡 In Development |
-| **[ModelVault](https://github.com/nitinpurohit412/ModelVault)** | A role-based access management system with user roles, permissions, and protected APIs. | 🔵 In Progress |
+<sub>Made with curiosity, coffee, and a lot of debugging.</sub>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14243A,100:090D12&height=90&section=footer" width="100%" alt="Footer"/>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nitinpurohit412&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinpurohit412&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nitinpurohit412&theme=tokyonight&hide_border=true&background=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nitinpurohit412&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="95%" />
-</p>
-
----
-
-## ✨ A Few Things About Me
-
-- 🔨 I enjoy learning by building real projects.
-- 🔍 I'm interested in how large-scale software systems work.
-- 🧪 I like experimenting with new ideas and technologies.
-- 📈 I believe consistency matters more than perfection.
-
----
-
-<p align="center">
-  <i>Building, breaking, learning, and building again.</i>
-</p>
+</div>
